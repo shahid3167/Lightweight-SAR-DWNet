@@ -14,8 +14,14 @@ The framework comprises inertial signal acquisition, physical-unit conversion, s
 
 <p align="center">
   <a href="System_Figures/SAR_DWNet_Architecture_Stepwise.pdf">
-    <strong>View SAR-DWNet Architecture (PDF)</strong>
+    <img src="System_Figures/SAR_DWNet_Architecture_Stepwise.png"
+         width="850"
+         alt="Proposed SAR-DWNet Architecture">
   </a>
+</p>
+
+<p align="center">
+  <em>Figure 1. Architecture of the proposed SAR-DWNet framework.</em>
 </p>
 
 ## Repository Structure
