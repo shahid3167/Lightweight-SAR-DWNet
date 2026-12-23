@@ -13,7 +13,9 @@ The intended application is IoT-enabled assistive monitoring for elderly people 
 The framework comprises inertial signal acquisition, physical-unit conversion, sensor analysis, temporal segmentation, fall-event proxy corroboration, normalisation and lightweight convolutional classification. The classifier incorporates a convolutional stem, three scale-adaptive residual depthwise blocks, global average pooling and a binary classification head. Dual-scale temporal convolution captures local and extended motion characteristics without recurrent layers.
 
 <p align="center">
-  <img src="Results/SystemModel.png" width="850" alt="Conceptual IoT-oriented fall detection system">
+  <a href="System_Figures/SAR_DWNet_Architecture_Stepwise.pdf">
+    <strong>View SAR-DWNet Architecture (PDF)</strong>
+  </a>
 </p>
 
 ## Repository Structure
