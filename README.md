@@ -12,7 +12,9 @@ The intended application is IoT-enabled assistive monitoring for elderly people 
 
 The framework comprises inertial signal acquisition, physical-unit conversion, sensor analysis, temporal segmentation, fall-event proxy corroboration, normalisation and lightweight convolutional classification. The classifier incorporates a convolutional stem, three scale-adaptive residual depthwise blocks, global average pooling and a binary classification head. Dual-scale temporal convolution captures local and extended motion characteristics without recurrent layers.
 
-See [System_Figures](System_Figures/) for the preprocessing and model architecture illustrations.
+<p align="center">
+  <img src="Results/SystemModel.png" width="850" alt="Conceptual IoT-oriented fall detection system">
+</p>
 
 ## Repository Structure
 
